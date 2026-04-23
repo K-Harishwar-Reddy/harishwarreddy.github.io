@@ -300,3 +300,17 @@ a:hover {
     align-items: flex-start;
   }
 }
+
+
+main.section {
+  min-height: 70vh;
+}
+
+.publication-list li {
+  margin-bottom: 1rem;
+}
+
+.site-nav a.active {
+  color: var(--text);
+  font-weight: 700;
+}

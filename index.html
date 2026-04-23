@@ -3,215 +3,61 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Personal academic portfolio of Harishwar Reddy K, Ph.D. student in Electrical and Computer Engineering at the University of Florida." />
-  <title>Harishwar Reddy K | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>Harishwar Reddy K</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
   <header class="site-header">
     <div class="container nav-wrap">
-      <a href="#top" class="brand">Harishwar Reddy K</a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#publications">Publications</a>
-        <a href="#contact">Contact</a>
+      <a class="brand" href="index.html">Harishwar Reddy K</a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="publications.html">Publications</a>
+        <a href="projects.html">Projects</a>
+        <a href="cv.html">CV</a>
+        <a href="mailto:harishwarreddy.k@ufl.edu">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main id="top">
+  <main>
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <p class="eyebrow">Ph.D. Student | AI for Digital Pathology</p>
-          <h1>Building machine learning methods for digital pathology, foundation models, and multi-modal biomedical data.</h1>
+          <p class="eyebrow">Ph.D. Student · AI for Digital Pathology</p>
+          <h1>Harishwar Reddy K</h1>
           <p class="hero-text">
-            I am a Ph.D. student in Electrical and Computer Engineering at the University of Florida, with research interests spanning multi-modal learning, foundation models, self-supervised learning, digital pathology, and multi-omics.
+            I am a Ph.D. student in Electrical and Computer Engineering at the University of Florida,
+            working on foundation models, self-supervised learning, digital pathology, and multi-modal biomedical AI.
           </p>
+
           <div class="hero-actions">
-            <a class="button primary" href="#contact">Get in Touch</a>
-            <a class="button secondary" href="#publications">View Publications</a>
+            <a class="button primary" href="about.html">About Me</a>
+            <a class="button secondary" href="publications.html">Publications</a>
+            <a class="button secondary" href="cv.html">View CV</a>
           </div>
         </div>
 
-        <aside class="hero-card" aria-label="Profile summary">
-          <h2>Quick Snapshot</h2>
+        <aside class="hero-card">
+          <h2>Research Interests</h2>
           <ul class="summary-list">
-            <li><strong>Location:</strong> Gainesville, Florida, USA</li>
-            <li><strong>Affiliation:</strong> University of Florida</li>
-            <li><strong>Focus:</strong> Digital Pathology, SSL, Foundation Models</li>
-            <li><strong>Email:</strong> <a href="mailto:harishwarreddy.k@ufl.edu">harishwarreddy.k@ufl.edu</a></li>
+            <li>Foundation Models</li>
+            <li>Self-Supervised Learning</li>
+            <li>Digital Pathology</li>
+            <li>Multi-Omics</li>
+            <li>Multi-modal Biomedical AI</li>
           </ul>
         </aside>
-      </div>
-    </section>
-
-    <section id="about" class="section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-label">About Me</p>
-          <h2>Research-driven and interdisciplinary</h2>
-        </div>
-        <div class="content-card">
-          <p>
-            My work sits at the intersection of machine learning and computational pathology. I am particularly interested in developing robust, interpretable, and clinically meaningful AI systems for biomedical imaging, with an emphasis on histopathology and kidney disease.
-          </p>
-          <p>
-            Across my research, I have worked on self-supervised learning, segmentation, multiple instance learning, explainability, spatial transcriptomics, and cell detection. I enjoy building methods that connect strong technical foundations with real translational relevance in healthcare.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="education" class="section alt-bg">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-label">Education</p>
-          <h2>Academic Background</h2>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-meta">Aug 2023 - May 2027 (Anticipated)</div>
-            <div class="timeline-content">
-              <h3>University of Florida</h3>
-              <p>Ph.D. in Electrical and Computer Engineering</p>
-              <p>CGPA: 4.0 / 4.0 | Gainesville, Florida, USA</p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-meta">Oct 2020 - Jun 2022</div>
-            <div class="timeline-content">
-              <h3>Indian Institute of Science (IISc)</h3>
-              <p>M.Tech in Artificial Intelligence</p>
-              <p>CGPA: 8.2 / 10 | Bangalore, Karnataka, India</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience" class="section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-label">Work Experience</p>
-          <h2>Research and Industry Experience</h2>
-        </div>
-        <div class="cards-grid">
-          <article class="info-card">
-            <h3>Graduate Research Assistant</h3>
-            <p class="meta">University of Florida | Aug 2023 - Present</p>
-            <ul>
-              <li>Research in digital pathology, self-supervised learning, spatial transcriptomics, segmentation, and cell detection.</li>
-              <li>Trained a multi-stain and multi-resolution histopathology foundation model for kidney whole slide images.</li>
-              <li>Benchmarked state-of-the-art histopathology foundation models for kidney-specific tasks.</li>
-              <li>Developed MIL models using self-supervised embeddings for drug treatment response prediction in lupus nephritis.</li>
-              <li>Worked on explainability for models such as UNI and Prov-Gigapath.</li>
-            </ul>
-          </article>
-
-          <article class="info-card">
-            <h3>Research Intern</h3>
-            <p class="meta">Siemens, Bangalore | Apr 2023 - Jul 2023</p>
-            <ul>
-              <li>Worked on explainable active learning, deep learning pipelines, MLflow, and Prefect.</li>
-              <li>Fine-tuned models for baggage classification tasks in logistics data.</li>
-              <li>Developed an explainable active learning workflow for industrial image classification.</li>
-            </ul>
-          </article>
-
-          <article class="info-card">
-            <h3>Junior Research Fellow</h3>
-            <p class="meta">Indian Institute of Science | Jul 2022 - Mar 2023</p>
-            <ul>
-              <li>Worked on image classification, image enhancement, and visual explanation of convolutional neural networks.</li>
-              <li>Implemented Layer-CAM, Eigen-CAM, and HiResCAM on Inception-ResNet-v2 for OCT abnormality classification.</li>
-              <li>Co-authored and submitted research papers to venues including NeurIPS and ISBI.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills" class="section alt-bg">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-label">Skills</p>
-          <h2>Technical Toolkit</h2>
-        </div>
-        <div class="skills-grid">
-          <div class="skill-card">
-            <h3>Programming & ML</h3>
-            <p>Python, PyTorch, TensorFlow, NumPy, Pandas, Scikit-learn, Scikit-image, OpenCV, Matplotlib, MATLAB</p>
-          </div>
-          <div class="skill-card">
-            <h3>Imaging & Analysis</h3>
-            <p>Digital pathology, segmentation, cell detection, explainability, spatial transcriptomics, multi-modal learning</p>
-          </div>
-          <div class="skill-card">
-            <h3>Tools & Platforms</h3>
-            <p>MLflow, Prefect, ImageJ, 3D Slicer, QuPath, ImageScope, Aperio, LaTeX</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="publications" class="section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-label">Selected Publications</p>
-          <h2>Recent Scholarly Work</h2>
-        </div>
-        <div class="content-card">
-          <ol class="publication-list">
-            <li><strong>A Comprehensive Benchmark of Histopathology Foundation Models for Kidney Digital Pathology Images</strong> - Under Review in Nature Communications</li>
-            <li><strong>The Evolving Role of Machine Learning in Metabolomics for Precision Nutrition: A Systematic Review</strong> - Under Review in IEEE JBHI</li>
-            <li><strong>Guardians of Digital Safety: Benchmarking Large Language Models in the Fight Against Online Toxicity</strong> - Journal of Big Data, 2026</li>
-            <li><strong>FaceScanPaliGemma: Multi-agent Vision Language Models for Facial Attribute Recognition</strong> - Nature Scientific Reports, 2026</li>
-            <li><strong>Explainable Feature Embeddings from Histopathology Foundation Models: A Case Study for End Stage Kidney Disease Risk Analysis in Diabetic Nephropathy Patients</strong> - Medical Imaging 2025: Digital and Computational Pathology</li>
-            <li><strong>Health Is Beyond Genetics: On the Integration of Lifestyle and Environment in Real-Time for Hyper-Personalized Medicine</strong> - Frontiers in Public Health, 2025</li>
-            <li><strong>Deep-Learning-Based Visualization and Volumetric Analysis of Fluid Regions in Optical Coherence Tomography Scans</strong> - Diagnostics, 2023</li>
-            <li><strong>Denoising Enhances Visualization of Optical Coherence Tomography Images</strong> - NeurIPS Workshop on Medical Imaging, 2022</li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section alt-bg">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-label">Contact</p>
-          <h2>Let’s Connect</h2>
-        </div>
-        <div class="contact-grid">
-          <div class="content-card">
-            <p>I am always happy to connect regarding research collaborations, academic opportunities, and work at the intersection of AI and biomedical imaging.</p>
-            <ul class="contact-list">
-              <li><strong>Email:</strong> <a href="mailto:harishwarreddy.k@ufl.edu">harishwarreddy.k@ufl.edu</a></li>
-              <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/khreddy" target="_blank" rel="noopener noreferrer">linkedin.com/in/khreddy</a></li>
-              <li><strong>Location:</strong> Gainesville, Florida, USA</li>
-              <li><strong>Homepage / Google Scholar:</strong> Add your preferred live links here before publishing</li>
-            </ul>
-          </div>
-          <div class="content-card note-card">
-            <h3>Before You Publish</h3>
-            <p>Replace any placeholder links with your actual Homepage and Google Scholar URLs. You can also add your CV PDF to the repository and link it from the hero section as a downloadable resume.</p>
-          </div>
-        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-wrap">
-      <p>&copy; 2026 Harishwar Reddy K. Built for GitHub Pages.</p>
-      <a href="#top">Back to top</a>
+      <p>© 2026 Harishwar Reddy K</p>
     </div>
   </footer>
 </body>
-</html>
+</html>sindex
