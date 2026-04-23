@@ -314,3 +314,12 @@ main.section {
   color: var(--text);
   font-weight: 700;
 }
+
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
